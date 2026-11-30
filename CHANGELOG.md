@@ -1,5 +1,9 @@
 # Jurnal de modificări — ACORDAJ
 
+## 3.1.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 3.1.3 — 2026-11-19
 
 - Ortografie: „Curăţarea Aurei” (cu sedilă) → „Curățarea Aurei” (cu virgulă dedesubt) în numele „Aura Sweep Attunement (Curățarea Aurei)” din atlas și în pachetul de chei de traducere; căutarea și traducerile nu depind de variantă (cheile de căutare sunt normalizate), iar favoritele/bifările sunt indexate după poziție, deci nu se pierd
