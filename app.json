@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "acordaj",
   "name": "ACORDAJ — Atlasul celor 1134 de sisteme spirituale",
-  "version": "3.1.3",
-  "updated": "2026-11-22",
+  "version": "3.1.4",
+  "updated": "2026-11-29",
   "description": "Atlas offline al celor 1134 de cursuri, sisteme și inițieri spirituale (lista de pe cursurispirituale.webnode.ro, neafiliat), cu context istoric și discernământ critic; fără validare științifică. Un singur fișier HTML, fără server și fără urmărire.",
   "egress": [
     {
@@ -28,8 +28,8 @@
     "acordaj.theme",
     "acordaj.v1"
   ],
-  "sizeBytes": 2323603,
-  "sha256": "1dbbd1e52af10062ea4e174c15fabb3202e049455b18633d42c54f82fd63b8d5",
+  "sizeBytes": 2324984,
+  "sha256": "37b6f27e7b2fbd21d27865e536b8f2990b65efb393b117bdcbc7113c0f39ab32",
   "csp": {
     "present": true,
     "directives": {

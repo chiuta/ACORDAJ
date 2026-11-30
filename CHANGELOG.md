@@ -1,5 +1,12 @@
 # Jurnal de modificări — ACORDAJ
 
+## 3.1.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” + nivel de dovezi 0 (tradiție / valoare culturală, ca în catalogul hubului) în fila „Despre”, în 8 limbi (chei noi adăugate la sfârșitul `i18n/keys.js` și al fiecărui pachet de limbă). Spune că sursa listează doar titluri, că aplicația nu confirmă afirmații de vindecare/protecție/„activare”, că pentru Reiki recenziile sistematice nu au găsit dovezi convingătoare și că impresia de potrivire se explică prin efectul Barnum (Forer, 1949).
+- Suma de integritate `EMBED_SHA` recalculată; test nou `tests/antet.test.mjs` (8 limbi, fără rețea).
+
+Nu implementat / de reținut: traducerile noi sunt asistate de AI, neverificate nativ; formularea despre recenziile Reiki e generală și nu a fost verificată față de sursa primară în acest mediu (de confirmat de autor); `tests/fff-r8.test.mjs` nu a putut rula aici (necesită axe-core, absent; pică identic și fără modificările mele).
+
 ## 3.1.3 — 2026-11-19
 
 - Ortografie: „Curăţarea Aurei” (cu sedilă) → „Curățarea Aurei” (cu virgulă dedesubt) în numele „Aura Sweep Attunement (Curățarea Aurei)” din atlas și în pachetul de chei de traducere; căutarea și traducerile nu depind de variantă (cheile de căutare sunt normalizate), iar favoritele/bifările sunt indexate după poziție, deci nu se pierd
