@@ -59,10 +59,10 @@ Verified by audit: the page has a strict CSP (`connect-src 'none'`) and makes no
 
 ## Provenance of the title list and author consent (2026-10-27)
 
-The 1134 titles were taken from cursurispirituale.webnode.ro. A visible band under the header of the app (Romanian and English) now says so, and states that **the consent of that list's author has not been confirmed — to be clarified**. The app does not claim that consent exists. Nothing was removed or withdrawn. The existing "Rights and attribution" block (footer) is unchanged: ACORDAJ is not affiliated with the source site, the MIT licence covers only the author's code and structure, and takedown requests go to alexio@trom.tf.
+The 1134 titles were taken from cursurispirituale.webnode.ro. A visible band under the header of the app (Romanian and English) now says so, and states that **the consent of that list's author has not been confirmed — to be clarified**. The app does not claim that consent exists. Nothing was removed or withdrawn. The existing "Rights and attribution" block (footer) is unchanged: ACORDAJ is not affiliated with the source site, the Apache-2.0 licence covers only the author's code and structure, and takedown requests go to alexio@trom.tf.
 
 ## License
-MIT licence for the code and structure of the app — see `LICENSE`. The titles of the 1134 courses come from cursurispirituale.webnode.ro and are not part of this licence (the rights over the list have not been verified). The texts in the page were aligned with the MIT licence in the round 2 audit (they previously mentioned "non-commercial purposes").
+Apache-2.0 licence for the code and structure of the app — see `LICENSE`. The titles of the 1134 courses come from cursurispirituale.webnode.ro and are not part of this licence (the rights over the list have not been verified). The texts in the page were aligned with the Apache-2.0 licence in the round 2 audit (they previously mentioned "non-commercial purposes").
 
 ## New features (v2.2.0)
 

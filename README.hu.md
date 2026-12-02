@@ -55,10 +55,10 @@ Audittal ellenőrizve: az oldalon szigorú CSP van (`connect-src 'none'`), és n
 - **A szerző része:** az alkalmazás kódja és szerkezete, Apache-2.0 licenc alatt (lásd `LICENSE`). A megadott licenc CSAK erre a részre vonatkozik. Az Apache-2.0 licenc **nem** fedi a címeket és a harmadik felek anyagait; ezek jogai a tulajdonosaikat illetik.
 - **Helyesbítés / eltávolítás:** ha jogtulajdonos vagy megemlített személy vagy, és helyesbítést vagy eltávolítást kérsz, írj az alexio@trom.tf címre; 7 napon belül válaszolunk.
 
-*Rights and attribution (EN) — Jogok és forrásmegjelölés (összefoglaló).* Az 1134 kurzuscím a [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/) oldalról származik, az ottani sorrendben és számozással megőrizve; a forrást és jogtulajdonosaikat illetik. Az ACORDAJ független projekt, nincs kapcsolatban azzal az oldallal, és az nem hagyta jóvá. A szerző része (kód és szerkezet) MIT licenc alatt áll; az MIT licenc nem fedi a címeket és más harmadik féltől származó anyagot. A jogtulajdonosok vagy megemlített személyek, akik helyesbítést vagy eltávolítást kérnek: írjanak az alexio@trom.tf címre; 7 napon belül válaszolunk.
+*Rights and attribution (EN) — Jogok és forrásmegjelölés (összefoglaló).* Az 1134 kurzuscím a [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/) oldalról származik, az ottani sorrendben és számozással megőrizve; a forrást és jogtulajdonosaikat illetik. Az ACORDAJ független projekt, nincs kapcsolatban azzal az oldallal, és az nem hagyta jóvá. A szerző része (kód és szerkezet) Apache-2.0 licenc alatt áll; az Apache-2.0 licenc nem fedi a címeket és más harmadik féltől származó anyagot. A jogtulajdonosok vagy megemlített személyek, akik helyesbítést vagy eltávolítást kérnek: írjanak az alexio@trom.tf címre; 7 napon belül válaszolunk.
 
 ## Licenc
-MIT licenc az alkalmazás kódjára és szerkezetére — lásd `LICENSE`. Az 1134 kurzus címei a cursurispirituale.webnode.ro oldalról származnak, és nem tartoznak ehhez a licenchez (a lista jogait nem ellenőriztük). Az oldal szövegeit a 2. kör auditjában igazítottuk az MIT licenchez (korábban „nem kereskedelmi célra” szerepelt bennük).
+Apache-2.0 licenc az alkalmazás kódjára és szerkezetére — lásd `LICENSE`. Az 1134 kurzus címei a cursurispirituale.webnode.ro oldalról származnak, és nem tartoznak ehhez a licenchez (a lista jogait nem ellenőriztük). Az oldal szövegeit a 2. kör auditjában igazítottuk az Apache-2.0 licenchez (korábban „nem kereskedelmi célra” szerepelt bennük).
 
 ## Új funkciók (v2.2.0)
 

@@ -61,10 +61,10 @@ Verificat prin audit: pagina are CSP strictă (`connect-src 'none'`) și nu face
 
 ## Proveniența listei de titluri și acordul autorului (2026-10-27)
 
-Cele 1134 de titluri sunt preluate de pe cursurispirituale.webnode.ro. O bandă vizibilă sub antetul aplicației (română și engleză) spune acum acest lucru și precizează că **acordul autorului acelei liste nu a fost confirmat — de clarificat**. Aplicația nu pretinde că există un acord. Nu s-a retras și nu s-a șters nimic. Blocul existent „Drepturi și atribuire” (subsol) rămâne neschimbat: ACORDAJ este neafiliat cu site-ul sursă, licența MIT acoperă doar codul și structura autorului, iar cererile de retragere se trimit la alexio@trom.tf.
+Cele 1134 de titluri sunt preluate de pe cursurispirituale.webnode.ro. O bandă vizibilă sub antetul aplicației (română și engleză) spune acum acest lucru și precizează că **acordul autorului acelei liste nu a fost confirmat — de clarificat**. Aplicația nu pretinde că există un acord. Nu s-a retras și nu s-a șters nimic. Blocul existent „Drepturi și atribuire” (subsol) rămâne neschimbat: ACORDAJ este neafiliat cu site-ul sursă, licența Apache-2.0 acoperă doar codul și structura autorului, iar cererile de retragere se trimit la alexio@trom.tf.
 
 ## Licență
-Licență Apache-2.0 pentru codul și structura aplicației — vezi `LICENSE`. Titlurile celor 1134 de cursuri provin de pe cursurispirituale.webnode.ro și nu fac parte din această licență (drepturile asupra listei nu au fost verificate). Textele din pagină au fost aliniate la licența MIT în audit-ul rundei 2 (anterior menționau „fără scop comercial”).
+Licență Apache-2.0 pentru codul și structura aplicației — vezi `LICENSE`. Titlurile celor 1134 de cursuri provin de pe cursurispirituale.webnode.ro și nu fac parte din această licență (drepturile asupra listei nu au fost verificate). Textele din pagină au fost aliniate la licența Apache-2.0 în audit-ul rundei 2 (anterior menționau „fără scop comercial”).
 
 ## Funcții noi (v2.2.0)
 

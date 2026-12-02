@@ -52,13 +52,13 @@ Verificado mediante auditoría: la página tiene una CSP estricta (`connect-src 
 ## Derechos y atribución
 - **Fuente de la lista:** los 1134 títulos proceden de [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), conservados en el orden y la numeración de ese sitio. Los títulos pertenecen a la fuente y a sus titulares; no se han verificado los derechos sobre la lista original.
 - **Proyecto independiente:** ACORDAJ no está afiliado al sitio de origen y no está aprobado ni respaldado por este.
-- **Parte del autor:** el código y la estructura de la aplicación, bajo licencia MIT (véase `LICENSE`). La licencia declarada se aplica SOLO a esta parte. La licencia MIT **no** cubre los títulos ni los materiales de terceros; los derechos sobre estos pertenecen a sus titulares.
+- **Parte del autor:** el código y la estructura de la aplicación, bajo licencia Apache-2.0 (véase `LICENSE`). La licencia declarada se aplica SOLO a esta parte. La licencia Apache-2.0 **no** cubre los títulos ni los materiales de terceros; los derechos sobre estos pertenecen a sus titulares.
 - **Rectificación / retirada:** si eres titular de derechos o una persona mencionada y deseas la corrección o la retirada, escribe a alexio@trom.tf; respondemos en 7 días.
 
-*Derechos y atribución (EN).* Los 1134 títulos de cursos proceden de [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), conservados en el orden y la numeración de ese sitio; pertenecen a la fuente y a sus titulares de derechos. ACORDAJ es un proyecto independiente, no afiliado a ese sitio ni respaldado por él. La parte del autor (código y estructura) está bajo licencia MIT; la licencia MIT no cubre los títulos ni otros materiales de terceros. Los titulares de derechos o personas mencionadas que deseen corrección o retirada: escribid a alexio@trom.tf; respondemos en 7 días.
+*Derechos y atribución (EN).* Los 1134 títulos de cursos proceden de [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), conservados en el orden y la numeración de ese sitio; pertenecen a la fuente y a sus titulares de derechos. ACORDAJ es un proyecto independiente, no afiliado a ese sitio ni respaldado por él. La parte del autor (código y estructura) está bajo licencia Apache-2.0; la licencia Apache-2.0 no cubre los títulos ni otros materiales de terceros. Los titulares de derechos o personas mencionadas que deseen corrección o retirada: escribid a alexio@trom.tf; respondemos en 7 días.
 
 ## Licencia
-Licencia Apache-2.0 para el código y la estructura de la aplicación — véase `LICENSE`. Los títulos de los 1134 cursos proceden de cursurispirituale.webnode.ro y no forman parte de esta licencia (no se han verificado los derechos sobre la lista). Los textos de la página se alinearon con la licencia MIT en la auditoría de la ronda 2 (antes mencionaban «sin fines comerciales»).
+Licencia Apache-2.0 para el código y la estructura de la aplicación — véase `LICENSE`. Los títulos de los 1134 cursos proceden de cursurispirituale.webnode.ro y no forman parte de esta licencia (no se han verificado los derechos sobre la lista). Los textos de la página se alinearon con la licencia Apache-2.0 en la auditoría de la ronda 2 (antes mencionaban «sin fines comerciales»).
 
 ## Funciones nuevas (v2.2.0)
 
