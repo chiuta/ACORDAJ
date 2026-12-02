@@ -58,7 +58,7 @@ Verificado por auditoria: a página tem uma CSP rigorosa (`connect-src 'none'`) 
 *Direitos e atribuição (EN).* Os 1134 títulos de cursos provêm de [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), mantidos na ordem e na numeração desse sítio; pertencem à fonte e aos seus titulares de direitos. O ACORDAJ é um projeto independente, não afiliado a esse sítio nem por ele apoiado. A parte do autor (código e estrutura) está sob licença MIT; a licença MIT não abrange os títulos nem outro material de terceiros. Os titulares de direitos ou pessoas mencionadas que pretendam correção ou retirada: escrevam para alexio@trom.tf; respondemos em 7 dias.
 
 ## Licença
-Licença MIT para o código e a estrutura da aplicação — ver `LICENSE`. Os títulos dos 1134 cursos provêm de cursurispirituale.webnode.ro e não fazem parte desta licença (os direitos sobre a lista não foram verificados). Os textos da página foram alinhados com a licença MIT na auditoria da ronda 2 (anteriormente mencionavam «sem fins comerciais»).
+Licença Apache-2.0 para o código e a estrutura da aplicação — ver `LICENSE`. Os títulos dos 1134 cursos provêm de cursurispirituale.webnode.ro e não fazem parte desta licença (os direitos sobre a lista não foram verificados). Os textos da página foram alinhados com a licença MIT na auditoria da ronda 2 (anteriormente mencionavam «sem fins comerciais»).
 
 ## Novas funcionalidades (v2.2.0)
 

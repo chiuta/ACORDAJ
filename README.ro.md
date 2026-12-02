@@ -54,7 +54,7 @@ Verificat prin audit: pagina are CSP strictă (`connect-src 'none'`) și nu face
 ## Drepturi și atribuire
 - **Sursa listei:** cele 1134 de titluri provin de pe [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), păstrate în ordinea și numerotarea de acolo. Titlurile aparțin sursei și titularilor lor; drepturile asupra listei originale nu au fost verificate.
 - **Proiect independent:** ACORDAJ nu este afiliat cu site-ul sursă și nu este aprobat sau susținut de acesta.
-- **Partea autorului:** codul și structura aplicației, sub licența MIT (vezi `LICENSE`). Licența declarată se aplică DOAR acestei părți. Licența MIT **nu** acoperă titlurile și materialele terțe; drepturile asupra acestora aparțin titularilor.
+- **Partea autorului:** codul și structura aplicației, sub licența Apache-2.0 (vezi `LICENSE`). Licența declarată se aplică DOAR acestei părți. Licența Apache-2.0 **nu** acoperă titlurile și materialele terțe; drepturile asupra acestora aparțin titularilor.
 - **Rectificare / retragere:** dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea, scrie la alexio@trom.tf; răspundem în 7 zile.
 
 *Rights and attribution (EN).* The 1134 course titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in that site's order and numbering; they belong to the source and their rights holders. ACORDAJ is an independent project, not affiliated with or endorsed by that site. The author's part (code and structure) is under the MIT licence; the MIT licence does not cover the titles or other third-party material. Rights holders or mentioned persons wishing correction or removal: write to alexio@trom.tf; we reply within 7 days.
@@ -64,7 +64,7 @@ Verificat prin audit: pagina are CSP strictă (`connect-src 'none'`) și nu face
 Cele 1134 de titluri sunt preluate de pe cursurispirituale.webnode.ro. O bandă vizibilă sub antetul aplicației (română și engleză) spune acum acest lucru și precizează că **acordul autorului acelei liste nu a fost confirmat — de clarificat**. Aplicația nu pretinde că există un acord. Nu s-a retras și nu s-a șters nimic. Blocul existent „Drepturi și atribuire” (subsol) rămâne neschimbat: ACORDAJ este neafiliat cu site-ul sursă, licența MIT acoperă doar codul și structura autorului, iar cererile de retragere se trimit la alexio@trom.tf.
 
 ## Licență
-Licență MIT pentru codul și structura aplicației — vezi `LICENSE`. Titlurile celor 1134 de cursuri provin de pe cursurispirituale.webnode.ro și nu fac parte din această licență (drepturile asupra listei nu au fost verificate). Textele din pagină au fost aliniate la licența MIT în audit-ul rundei 2 (anterior menționau „fără scop comercial”).
+Licență Apache-2.0 pentru codul și structura aplicației — vezi `LICENSE`. Titlurile celor 1134 de cursuri provin de pe cursurispirituale.webnode.ro și nu fac parte din această licență (drepturile asupra listei nu au fost verificate). Textele din pagină au fost aliniate la licența MIT în audit-ul rundei 2 (anterior menționau „fără scop comercial”).
 
 ## Funcții noi (v2.2.0)
 
