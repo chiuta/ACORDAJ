@@ -28,8 +28,8 @@
     "acordaj.theme",
     "acordaj.v1"
   ],
-  "sizeBytes": 2345483,
-  "sha256": "5308258a7005b3cf31f8af9f52491f09caab26c102d6b4d27a128b90b725ceac",
+  "sizeBytes": 2345504,
+  "sha256": "74fa9c0d9826c847ca6433f5bc6b87eb04ce92404a11eee20c3afba96888c304",
   "csp": {
     "present": true,
     "directives": {
