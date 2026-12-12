@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://acordaj.chiuta.ro/sitemap.xml
