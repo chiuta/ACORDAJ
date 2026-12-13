@@ -57,7 +57,7 @@ Verificat prin audit: pagina are CSP strictă (`connect-src 'none'`) și nu face
 - **Partea autorului:** codul și structura aplicației, sub licența Apache-2.0 (vezi `LICENSE`). Licența declarată se aplică DOAR acestei părți. Licența Apache-2.0 **nu** acoperă titlurile și materialele terțe; drepturile asupra acestora aparțin titularilor.
 - **Rectificare / retragere:** dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea, scrie la alexio@trom.tf; răspundem în 7 zile.
 
-*Rights and attribution (EN).* The 1134 course titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in that site's order and numbering; they belong to the source and their rights holders. ACORDAJ is an independent project, not affiliated with or endorsed by that site. The author's part (code and structure) is under the MIT licence; the MIT licence does not cover the titles or other third-party material. Rights holders or mentioned persons wishing correction or removal: write to alexio@trom.tf; we reply within 7 days.
+*Rights and attribution (EN).* The 1134 course titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in that site's order and numbering; they belong to the source and their rights holders. ACORDAJ is an independent project, not affiliated with or endorsed by that site. The author's part (code and structure) is under the Apache-2.0 licence; the Apache-2.0 licence does not cover the titles or other third-party material. Rights holders or mentioned persons wishing correction or removal: write to alexio@trom.tf; we reply within 7 days.
 
 ## Proveniența listei de titluri și acordul autorului (2026-10-27)
 

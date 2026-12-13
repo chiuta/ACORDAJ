@@ -52,10 +52,10 @@ Verified by audit: the page has a strict CSP (`connect-src 'none'`) and makes no
 ## Rights and attribution
 - **Source of the list:** the 1134 titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in the order and numbering found there. The titles belong to the source and their rights holders; the rights over the original list have not been verified.
 - **Independent project:** ACORDAJ is not affiliated with the source site and is not approved or endorsed by it.
-- **The author's part:** the code and structure of the app, under the MIT licence (see `LICENSE`). The declared licence applies ONLY to this part. The MIT licence does **not** cover the titles and third-party materials; the rights over them belong to their holders.
+- **The author's part:** the code and structure of the app, under the Apache-2.0 licence (see `LICENSE`). The declared licence applies ONLY to this part. The Apache-2.0 licence does **not** cover the titles and third-party materials; the rights over them belong to their holders.
 - **Correction / removal:** if you are a rights holder or a person mentioned and wish for correction or removal, write to alexio@trom.tf; we reply within 7 days.
 
-*Rights and attribution (EN).* The 1134 course titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in that site's order and numbering; they belong to the source and their rights holders. ACORDAJ is an independent project, not affiliated with or endorsed by that site. The author's part (code and structure) is under the MIT licence; the MIT licence does not cover the titles or other third-party material. Rights holders or mentioned persons wishing correction or removal: write to alexio@trom.tf; we reply within 7 days.
+*Rights and attribution (EN).* The 1134 course titles come from [cursurispirituale.webnode.ro](https://cursurispirituale.webnode.ro/), kept in that site's order and numbering; they belong to the source and their rights holders. ACORDAJ is an independent project, not affiliated with or endorsed by that site. The author's part (code and structure) is under the Apache-2.0 licence; the Apache-2.0 licence does not cover the titles or other third-party material. Rights holders or mentioned persons wishing correction or removal: write to alexio@trom.tf; we reply within 7 days.
 
 ## Provenance of the title list and author consent (2026-10-27)
 
