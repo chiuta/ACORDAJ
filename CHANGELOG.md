@@ -1,5 +1,10 @@
 # Jurnal de modificări — ACORDAJ
 
+## Neversionat — 2026-12-13
+
+- Robustețe: importul pachetelor colegilor, al cercului de studiu și al hărții de mentorat citește cel mult 2 MB (pachete) / 5 MB; fișierele mai mari sunt respinse ca invalide
+- Teste: tests/import-size.test.mjs
+
 ## Neversionat — 2026-12
 
 - Accesibilitate: lista de cursuri are acum un singur punct de oprire pentru Tab (tabindex rulant) în loc de 1134; navigare cu ↑ ↓ PageUp PageDown Home End; focusul rămâne pe element după re-randare; contorul `#cnt` este regiune de stare (`role=status`). Test nou: `tests/list-keyboard.test.mjs`.
