@@ -1,5 +1,9 @@
 # Jurnal de modificări — ACORDAJ
 
+## Neversionat — 2026-12
+
+- Accesibilitate: lista de cursuri are acum un singur punct de oprire pentru Tab (tabindex rulant) în loc de 1134; navigare cu ↑ ↓ PageUp PageDown Home End; focusul rămâne pe element după re-randare; contorul `#cnt` este regiune de stare (`role=status`). Test nou: `tests/list-keyboard.test.mjs`.
+
 ## 3.1.5 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.
