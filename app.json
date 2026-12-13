@@ -28,8 +28,8 @@
     "acordaj.theme",
     "acordaj.v1"
   ],
-  "sizeBytes": 2347469,
-  "sha256": "5c99fe9d55b40386908f9130d0e7ae8a4b149ea05f362a0339fb3317a1ac24ed",
+  "sizeBytes": 2347558,
+  "sha256": "ae97aef0034ad58755b1d7630782fe4712d250eabed50225451114e40195bfa7",
   "csp": {
     "present": true,
     "directives": {
@@ -85,7 +85,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
