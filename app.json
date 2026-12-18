@@ -28,8 +28,8 @@
     "acordaj.theme",
     "acordaj.v1"
   ],
-  "sizeBytes": 2347469,
-  "sha256": "5c99fe9d55b40386908f9130d0e7ae8a4b149ea05f362a0339fb3317a1ac24ed",
+  "sizeBytes": 2377109,
+  "sha256": "02c0274c4cc0e5adea895e34933120ec9aeb4a8687857a727b797609075fd100",
   "csp": {
     "present": true,
     "directives": {
@@ -76,6 +76,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -85,7 +86,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -96,6 +97,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -113,5 +115,16 @@
     ],
     "note": "Butonul din panoul de transparență încearcă, doar la clic, un fetch către https://example.com/ pentru a arăta că CSP-ul îl blochează. Nu trimite date și nu este o dependență."
   },
-  "egressNote": "Nicio cerere de rețea reală. Intrarea example.com din etichetă este autotestul CSP (la clic, blocat de CSP)."
+  "egressNote": "Nicio cerere de rețea reală. Intrarea example.com din etichetă este autotestul CSP (la clic, blocat de CSP).",
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
