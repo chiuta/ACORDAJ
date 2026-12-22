@@ -28,13 +28,13 @@
     "acordaj.theme",
     "acordaj.v1"
   ],
-  "sizeBytes": 2380045,
-  "sha256": "4559b7bb86bfa8bc4eff5648b32a849a211c329c4e64814ebbfe4455d9dcd2c1",
+  "sizeBytes": 2382483,
+  "sha256": "348a3cf2728540a9ef92463a02cef47b5240102df40fd71095fe4844e2b8d166",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "'self' sha256×8",
+      "script-src": "'self' sha256×9",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
