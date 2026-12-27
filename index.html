@@ -7556,7 +7556,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0f0f1e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>ACORDAJ — Atlasul celor 1134 de sisteme spirituale</title>
 <meta name="description" content="Atlas offline al celor 1134 de cursuri, sisteme și inițieri spirituale (lista de pe cursurispirituale.webnode.ro, neafiliat), cu context istoric și discernământ critic; fără validare științifică. Un singur fișier HTML, fără server și fără urmărire.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-aGmK/aJ3r6tB1YsCVWjmkyG+MZ0PAOiKnuvkvqVhkPU=' 'sha256-UmwLKpXR/vgKfWOPrprsNj98nRuGyLhmgIv5gF7W2n4=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-oMFMiovD6++9vN6YF8RJgXRR/uCYk5gJJXRwftqrVo8=' 'sha256-KlRKQ9IFnIa2AZNkWJrOaQrXIH51vctbUwTgYfx/6Ws=' 'sha256-8tLMuC3LWeYlhK2jmgBD0edpRk8/pJMmE2eEqwrrc2U=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob: data:; connect-src 'none'; font-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-aGmK/aJ3r6tB1YsCVWjmkyG+MZ0PAOiKnuvkvqVhkPU=' 'sha256-UmwLKpXR/vgKfWOPrprsNj98nRuGyLhmgIv5gF7W2n4=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-oMFMiovD6++9vN6YF8RJgXRR/uCYk5gJJXRwftqrVo8=' 'sha256-jRfJq5c74yLfawAOwNbHBNC+N2KaOKdyToHDmHZA9yo=' 'sha256-8tLMuC3LWeYlhK2jmgBD0edpRk8/pJMmE2eEqwrrc2U=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob: data:; connect-src 'none'; font-src 'none'; form-action 'none'; base-uri 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <style>
 :root{--bg:#0f1020;--panel:#171934;--panel2:#1e2142;--ink:#e9e7f5;--mute:#9b98bd;--gold:#e0b45c;--line:#2c2f5c;--ok:#6cc59a;--hot:#c98bf0;--radius:12px}
 :root[data-theme=light]{--bg:#f6f3ea;--panel:#fffdf7;--panel2:#efe9d8;--ink:#23213a;--mute:#6b6788;--gold:#8c610c;--line:#d9d0b6;--ok:#2d8a5f;--hot:#7b3fa8}
@@ -18115,21 +18115,72 @@ function resetUI() {
   renderCats();
   applySet();
 }
-function applyImport(obj, mode) {
+function mergeProt(T, prot) {
+  PROT_TOP.forEach((k) => {
+    if (prot[k] !== void 0) T[k] = deepMerge(prot[k], T[k] || (Array.isArray(prot[k]) ? [] : {}));
+  });
+  T.feat = T.feat || {};
+  Object.keys(prot.f || {}).forEach((k) => {
+    T.feat[k] = T.feat[k] !== void 0 ? deepMerge(prot.f[k], T.feat[k]) : prot.f[k];
+  });
+}
+function askFilePw() {
+  return new Promise((res) => {
+    const m = modal('<h2>Fișierul are seif criptat</h2><p class="num">Introdu parola seifului din fișier.</p><input type="password" id="ipw" placeholder="Parola" autocomplete="off"><button class="btn on" id="iok">Importă</button>');
+    const go = () => {
+      const v = $("ipw").value;
+      closeModal();
+      res(v);
+    };
+    $("iok").onclick = go;
+    $("ipw").onkeydown = (e) => {
+      if (e.key === "Enter") go();
+    };
+    const x = document.querySelector("#modal [data-mx]");
+    if (x) x.addEventListener("click", () => res(null));
+  });
+}
+function importFail(x) {
+  toast(x && x.message === "locked" ? "Deblochează întâi seiful; nu s-a importat nimic." : "Import eșuat (parolă greșită sau fișier deteriorat). Datele tale au rămas neschimbate.");
+}
+/* Totul se decriptează în memorie înainte de orice scriere; rezultatul are un singur seif și o singură cheie. */
+async function applyImport(obj, mode) {
   if (!obj || obj.app !== "ACORDAJ" || typeof obj.data !== "object") throw new Error("Fișier necunoscut");
-  const inc = obj.data;
+  if (S.enc && !VT.unlocked) throw new Error("locked");
+  const inc = JSON.parse(JSON.stringify(obj.data));
+  let filePw = null;
+  if (inc.enc) {
+    const e = inc.enc;
+    if (!Number.isInteger(e.iter) || e.iter < 1 || e.iter > 2e7) throw new Error("iter");
+    filePw = await askFilePw();
+    if (filePw === null) return false;
+    const key = await deriveKey(filePw, bB(e.salt), e.iter);
+    const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bB(e.iv) }, key, bB(e.ct));
+    delete inc.enc;
+    mergeProt(inc, JSON.parse(new TextDecoder().decode(pt)));
+  }
+  const curEnc = S.enc || null;
   if (mode === "replace") {
-    S = saneStore(JSON.parse(JSON.stringify(inc)));
+    S = saneStore(inc);
   } else {
     const cur = JSON.parse(JSON.stringify(S));
+    delete cur.enc;
     S = saneStore(deepMerge(cur, inc));
   }
   S.done = (S.done || []).filter((i) => Number.isInteger(i) && i >= 0 && i < ITEMS.length);
   S.fav = (S.fav || []).filter((i) => Number.isInteger(i) && i >= 0 && i < ITEMS.length);
   DONE = new Set(S.done);
   FAV = new Set(S.fav);
+  if (curEnc) {
+    S.enc = curEnc;
+    clearTimeout(VT.tm);
+    await encNow();
+  } else if (filePw !== null) {
+    await vaultEnable(filePw);
+  }
   store.set(S);
   resetUI();
+  return true;
 }
 function summarizeBundle(o) {
   const d = o.data || {};
@@ -18161,24 +18212,20 @@ function backupEvents() {
       }
       $("impInfo").innerHTML = "<p>Conține: " + esc(summarizeBundle(o)) + '.</p><div class="row2"><button class="btn on" id="imM">Îmbină cu ce am</button><button class="btn" id="imR">Înlocuiește tot</button></div>';
       $("imM").onclick = () => {
-        try {
-          applyImport(o, "merge");
+        applyImport(o, "merge").then((done) => {
+          if (!done) return;
           toast("Importat (îmbinat).");
           FEATV.data();
-        } catch (x) {
-          toast("Import eșuat.");
-        }
+        }).catch(importFail);
       };
       $("imR").onclick = () => {
         ffAsk(trUI("Înlocuiești TOT ce ai acum cu conținutul fișierului?")).then((ok) => {
           if (!ok) return;
-          try {
-            applyImport(o, "replace");
+          applyImport(o, "replace").then((done) => {
+            if (!done) return;
             toast("Importat (înlocuit).");
             FEATV.data();
-          } catch (x) {
-            toast("Import eșuat.");
-          }
+          }).catch(importFail);
         });
       };
     };
@@ -18596,9 +18643,10 @@ async function qrReceive(strs) {
     }
     info.innerHTML = "<p>Pachet primit: " + esc(summarizeBundle(o)) + '.</p><div class="row2"><button class="btn on" id="qiM">Îmbină</button><button class="btn" id="qiR">Înlocuiește parcursul</button></div>';
     $("qiM").onclick = () => {
-      applyImport(o, "merge");
-      toast("Importat.");
-      FEATV.data();
+      applyImport(o, "merge").then(() => {
+        toast("Importat.");
+        FEATV.data();
+      }).catch(importFail);
     };
     $("qiR").onclick = () => {
       ffAsk(trUI("Înlocuiești parcursul curent (note și jurnale rămân)?")).then((ok) => {
@@ -18724,13 +18772,7 @@ async function vaultUnlock(pw) {
   const key = await deriveKey(pw, bB(e.salt), e.iter);
   const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: bB(e.iv) }, key, bB(e.ct));
   const prot = JSON.parse(new TextDecoder().decode(pt));
-  PROT_TOP.forEach((k) => {
-    if (prot[k] !== void 0) S[k] = deepMerge(prot[k], S[k] || (Array.isArray(prot[k]) ? [] : {}));
-  });
-  S.feat = S.feat || {};
-  Object.keys(prot.f || {}).forEach((k) => {
-    S.feat[k] = S.feat[k] !== void 0 ? deepMerge(prot.f[k], S.feat[k]) : prot.f[k];
-  });
+  mergeProt(S, prot);
   VT.key = key;
   VT.unlocked = true;
   document.body.classList.remove("vl");
@@ -20649,7 +20691,7 @@ function i18nInit() {
   i18nApply();
 }
 const BUILD = { name: "ACORDAJ", v: "3.2.1", date: "2026-10-22", schema: 2, lic: "Cod și structură: licență Apache-2.0 — liber de folosit, copiat și modificat, inclusiv comercial, și fără urmărire (trade-free), cu păstrarea notei de copyright. Titlurile cursurilor nu fac parte din această licență: aparțin sursei lor (cursurispirituale.webnode.ro, https://cursurispirituale.webnode.ro/); proiect independent, neafiliat cu sursa. Dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea: alexio@trom.tf (răspundem în 7 zile). / Code and structure: Apache-2.0 licence. The course titles are not covered by this licence: they belong to their source and rights holders; independent project, not affiliated with the source. Rights holders or mentioned persons wishing correction or removal: alexio@trom.tf (reply within 7 days)." };
-const EMBED_SHA='76f0c1f56dcdc50a1a317763f092c876c61b9a0177b7c019d9e6cb7eca698667';
+const EMBED_SHA='1b465a630be3cbaafee9748a3146123a1da42b11ece9124206bd54cf9e6398cb';
 function migrate() {
   const f = FT();
   const v = f.schema || 1;
@@ -20890,9 +20932,10 @@ labReg("dur", "bak", "Copii și instantanee", () => {
     ffAsk(trUI("Restaurezi instantaneul? Progresul curent (parcurse, salvate) va fi înlocuit.")).then((ok) => {
       if (!ok) return;
       const o = unpackEssential(x.p);
-      applyImport(o, "replace");
-      toast("Restaurat.");
-      FEATV.lab();
+      applyImport(o, "replace").then(() => {
+        toast("Restaurat.");
+        FEATV.lab();
+      }).catch(importFail);
     });
   });
 });

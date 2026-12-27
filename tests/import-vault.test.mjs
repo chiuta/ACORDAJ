@@ -1,0 +1,30 @@
+// Import peste seif (înlocuire / îmbinare). Rulare: node tests/import-vault.test.mjs  (PW_ROOT / CHROMIUM_PATH opționale; rețeaua e blocată)
+import {createRequire} from 'module'; import {fileURLToPath} from 'url'; import path from 'path';
+const require = createRequire(process.env.PW_ROOT || '/opt/node-tools/package.json'); const {chromium} = require('playwright');
+const URL_ = 'file://' + path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../index.html');
+let fail = 0; const ok = (c, n, i) => { console.log((c ? '  ok   ' : '  FAIL ') + n + (c || i === undefined ? '' : ' ' + JSON.stringify(i))); if (!c) fail++; };
+const browser = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
+const errs = [];
+async function fresh() { const ctx = await browser.newContext(); await ctx.route(/^https?:/, (r) => r.abort()); const p = await ctx.newPage(); p.on('pageerror', (e) => errs.push(e.message)); await p.goto(URL_); await p.waitForTimeout(1500); return p; }
+const imp = async (p, file, mode, pw) => { await p.evaluate(([f, m]) => { window.__r = applyImport(f, m).then(() => 'ok', (e) => 'err ' + e.message); }, [file, mode]); if (pw !== undefined) { await p.fill('#ipw', pw); await p.click('#iok'); } return p.evaluate(() => window.__r); };
+const after = async (p, pw) => { await p.waitForTimeout(500); await p.reload(); await p.waitForTimeout(1500); return p.evaluate(async (pw) => { const raw = localStorage.getItem('acordaj.v1'); await vaultUnlock(pw); return {raw, notes: Object.values(S.notes || {}).sort()}; }, pw); };
+const A = await fresh();
+const copy = await A.evaluate(async () => { S.notes = {1: 'NOTA-A'}; await vaultEnable('parola-fisier-1'); return bundleData(); });
+ok(await imp(A, copy, 'replace', 'parola-fisier-1') === 'ok', 'înlocuire cu copia proprie');
+let r = await after(A, 'parola-fisier-1'); ok(r.notes.join() === 'NOTA-A' && !r.raw.includes('NOTA-A'), 'nota rămâne, criptată', r);
+const B = await fresh();
+await B.evaluate(() => { S.notes = {2: 'NOTA-B'}; store.set(S); });
+ok((await imp(B, copy, 'merge', 'gresita')).startsWith('err'), 'parolă greșită: refuzat');
+ok(await B.evaluate(() => S.notes[2] === 'NOTA-B' && !S.enc), 'datele locale neschimbate');
+ok(await imp(B, copy, 'merge', 'parola-fisier-1') === 'ok', 'îmbinare fără seif local');
+r = await after(B, 'parola-fisier-1'); ok(r.notes.join() === 'NOTA-A,NOTA-B', 'ambele note', r);
+const C = await fresh();
+await C.evaluate(async () => { S.notes = {3: 'NOTA-C'}; await vaultEnable('parola-locala-2'); });
+ok(await imp(C, copy, 'merge', 'parola-fisier-1') === 'ok', 'îmbinare seif + seif');
+r = await after(C, 'parola-locala-2'); ok(r.notes.join() === 'NOTA-A,NOTA-C', 'ambele note, un singur seif', r);
+ok(await imp(C, copy, 'replace', 'parola-fisier-1') === 'ok', 'înlocuire cu seif străin');
+r = await after(C, 'parola-locala-2'); ok(r.notes.join() === 'NOTA-A', 'parola locală deschide datele din fișier', r);
+await C.evaluate(() => { VT.unlocked = false; });
+ok(await imp(C, copy, 'replace') === 'err locked', 'seif blocat: import refuzat');
+ok(errs.length === 0, 'fără erori de pagină', errs);
+await browser.close(); console.log(fail ? 'EȘEC: ' + fail : 'TOATE OK'); process.exit(fail ? 1 : 0);
